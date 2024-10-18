@@ -36,14 +36,14 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 
 
 ## Androbot, Inc. (1982–1984)
-* Fundador
+* **Fundador**
 * Fundada: 1982
 * Descontinuada: 1984
 * Bushnell fundou a Androbot, uma empresa voltada para a produção de robôs domésticos interativos. A empresa não teve sucesso comercial, mas foi um dos primeiros esforços no desenvolvimento de robótica para o consumidor.
 
 
 ## Axlon, Inc. (1985–1991)
-* Fundador
+* **Fundador**
 * Fundada: 1985
 * Vendida: 1991
 * A Axlon foi uma das empresas mais bem-sucedidas da Catalyst Technologies. Ela produzia brinquedos interativos e eletrônicos, incluindo brinquedos como os AG Bear, que eram programáveis e interativos. A Axlon foi eventualmente vendida para a Hasbro.
@@ -56,14 +56,14 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 * Bushnell cofundou a Etak, uma empresa de mapeamento digital e sistemas de navegação. A tecnologia de mapas da Etak foi pioneira e precursora dos sistemas modernos de GPS e mapeamento digital. A empresa foi vendida para a News Corporation em 1989.
 
 
-ByVideo, Inc. (1984–meados dos anos 1980)
-**Fundador**
+## ByVideo, Inc. (1984–meados dos anos 1980)
+* **Fundador**
 * Fundada: 1984
 * A ByVideo foi uma empresa criada por Bushnell para desenvolver terminais de vídeo interativos para fazer compras remotas e pagamentos. Embora inovadora, a empresa não teve sucesso comercial.
 
 
 ## uWink, Inc. (1999–2010)
-**Fundador**
+* **Fundador**
 * Fundada: 1999
 * Descontinuada: 2010
 * uWink foi um restaurante tecnológico fundado por Bushnell que usava mesas interativas com touchscreen para permitir que os clientes pedissem suas refeições e jogassem jogos enquanto esperavam. O conceito não alcançou grande sucesso, e a empresa foi descontinuada.
