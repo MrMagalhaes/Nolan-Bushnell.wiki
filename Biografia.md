@@ -23,7 +23,7 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 * **Co-fundador e CEO**
 * Fundada: 1972
 * Deixou a empresa: 1978
-* Junto com Ted Dabney, Bushnell cofundou a Atari, uma das empresas pioneiras na indústria dos videogames. A Atari lançou o famoso Pong e se tornou uma das maiores empresas de tecnologia e entretenimento da época. Bushnell deixou a empresa após vendê-la para a Warner Communications em 1976.
+* Junto com Ted Dabney, Bushnell cofundou a Atari, uma das empresas pioneiras na indústria dos videogames. A Atari lançou o famoso Pong e se tornou uma das maiores empresas de tecnologia e entretenimento da época. Em 1976, a Atari foi vendida para a Warner Communications por cerca de 28 milhões de dólares. Bushnell, no entanto, permaneceu brevemente na empresa após a venda, mas conflitos com a administração da Warner o levaram a deixar a Atari em 1978.
 
 
 ## [Chuck E. Cheese's Pizza Time Theatre](https://www.chuckecheese.com/) (1977–1984)
