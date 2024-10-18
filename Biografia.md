@@ -8,7 +8,7 @@ Nolan Kay Bushnell nasceu em Clearfield, Utah, Estados Unidos em 1943. Ele sempr
 Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de ser contratado pela Disney, mas a empresa não tinha o hábito de contratar recém-formados. Em vez disso, Bushnell trabalhou como engenheiro elétrico na Ampex. Na Ampex, ele conheceu o colega Ted Dabney e descobriu que eles tinham um interesse comum. Bushnell compartilhou sua ideia de uma pizzaria cheia de videogames com Dabney, e levou Dabney ao laboratório de informática do Laboratório de Inteligência Artificial de Stanford para mostrar-lhe a Spacewar.
 
 
-# Empresas Trabalhadas ou Fundadas
+# Empresas Trabalhadas e Fundadas
 
 ## [Ampex Corporation](https://www.ampex.com/) (1968–1971)
 ![download](https://github.com/user-attachments/assets/299e19f6-6545-4ce1-97db-25a9f04f5f57)
@@ -98,7 +98,7 @@ Este é o primeiro processo judicial envolvendo um videogame na história. O aco
 
 
 ## Atari, SA (Consultoria) (2010s)
-**Consultor**
+* **Consultor**
 Bushnell foi chamado como consultor para ajudar a reformular a Atari em seus anos mais recentes, embora seu papel tenha sido mais consultivo do que executivo.
 
 
