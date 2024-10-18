@@ -17,7 +17,7 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 * Bushnell trabalhou na Ampex, uma empresa de eletrônicos especializada em sistemas de gravação de vídeo e áudio. Foi aqui que ele teve a primeira exposição à tecnologia de circuitos digitais e desenvolvimento de hardware, experiência que foi fundamental para sua carreira futura.
 
 
-## [Atari](https://atari.com/) (1972–1978)
+## [Atari](https://atari.com/) (quase foi Syzygy) (1972–1978)
 ![download](https://github.com/user-attachments/assets/d69d48c1-9997-4ed3-8994-9bcf0a0a68d9)
 
 * **Co-fundador e CEO**
