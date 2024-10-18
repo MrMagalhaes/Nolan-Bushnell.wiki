@@ -26,9 +26,9 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 * Junto com Ted Dabney, Bushnell cofundou a Atari, uma das empresas pioneiras na indústria dos videogames. A Atari lançou o famoso Pong e se tornou uma das maiores empresas de tecnologia e entretenimento da época. Em 1976, a Atari foi vendida para a Warner Communications por cerca de 28 milhões de dólares. Bushnell, no entanto, permaneceu brevemente na empresa após a venda, mas conflitos com a administração da Warner o levaram a deixar a Atari em 1978.
 
 ## 1º Processo sobre games na história
-* A ideia por trás do primeiro grande sucesso da Atari, o jogo de tênis de mesa Pong, na verdade não era tão nova quanto se poderia imaginar. Nolan foi um dos convidados da demonstração do primeiro console doméstico, o Magnavox Odyssey, e examinou mais de perto os conceitos do tênis de mesa. Depois de retornar à Atari, ele sugeriu que Alcorn desenvolvesse um jogo semelhante usando o sistema de moedas de arcade. 
-Alcorn fez o que Nolan pediu e adicionou um mecanismo para acelerar as bolas de pingue-pongue com base no tempo de jogo. Pong foi lançado oficialmente em novembro de 1972, garantindo um sucesso absoluto no mercado arcade e originando inúmeras versões nos anos seguintes. A resposta chamou a atenção da Magnavox, que entrou com uma ação alegando plágio relacionado ao conceito do tênis de mesa. 
-Este é o primeiro processo judicial envolvendo um videogame na história. O acordo pagou à Magnavox US$ 700 mil, além de um ano de acesso aos produtos Atari. Isso resultou em Bushnell atrasando deliberadamente o lançamento de novos jogos e omitindo informações quando a Atari recebeu a visita de representantes da Magnavox.
+* A ideia por trás do primeiro grande sucesso da Atari, o jogo de tênis de mesa **Pong**, na verdade não era tão nova quanto se poderia imaginar. Nolan foi um dos convidados da demonstração do primeiro console doméstico, o **Magnavox Odyssey**, e examinou mais de perto os conceitos do tênis de mesa. **Depois de retornar à Atari, ele sugeriu que Alcorn desenvolvesse um jogo semelhante usando o sistema de moedas de arcade.**
+Alcorn fez o que Nolan pediu e adicionou um mecanismo para acelerar as bolas de pingue-pongue com base no tempo de jogo. Pong foi lançado oficialmente em novembro de 1972, garantindo um sucesso absoluto no mercado arcade e originando inúmeras versões nos anos seguintes. **A resposta chamou a atenção da Magnavox, que entrou com uma ação alegando plágio relacionado ao conceito do tênis de mesa**. 
+Este é o primeiro processo judicial envolvendo um videogame na história. O acordo pagou à **Magnavox US$ 700 mil**, além de um ano de acesso aos produtos Atari. **Isso resultou em Bushnell atrasando deliberadamente o lançamento de novos jogos e omitindo informações quando a Atari recebeu a visita de representantes da Magnavox.**
 
 ![images](https://github.com/user-attachments/assets/42caa4b7-c8f1-4951-8cdc-1618b6e236d8)
 
@@ -50,7 +50,7 @@ Este é o primeiro processo judicial envolvendo um videogame na história. O aco
 ## [Catalyst Technologies Capital Group](https://cattech.com/) (1981–1984)
 ![download](https://github.com/user-attachments/assets/b4240c8c-1020-4dbd-ab28-21f680653a9f)
 
-* Fundador
+* **Fundador**
 * Fundada: 1981
 * Um dos primeiros incubadores de startups do Vale do Silício, a Catalyst Technologies foi fundada por Bushnell para apoiar e financiar projetos de tecnologia inovadora. A empresa ajudou a lançar várias startups de tecnologia na época.
 
@@ -99,7 +99,7 @@ Este é o primeiro processo judicial envolvendo um videogame na história. O aco
 
 ## Atari, SA (Consultoria) (2010s)
 * **Consultor**
-Bushnell foi chamado como consultor para ajudar a reformular a Atari em seus anos mais recentes, embora seu papel tenha sido mais consultivo do que executivo.
+* Bushnell foi chamado como consultor para ajudar a reformular a Atari em seus anos mais recentes, embora seu papel tenha sido mais consultivo do que executivo.
 
 
 ## BrainRush (2012–atual)
