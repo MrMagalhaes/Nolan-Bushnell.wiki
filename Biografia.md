@@ -46,6 +46,7 @@ Este é o primeiro processo judicial envolvendo um videogame na história. O aco
 * Saiu: 1984 (empresa declarou falência)
 * Bushnell fundou o Chuck E. Cheese's Pizza Time Theatre, um conceito inovador que combinava restaurante com entretenimento ao vivo de animatrônicos e videogames de arcade. A empresa foi a primeira do tipo a oferecer uma experiência completa de entretenimento familiar. Bushnell deixou a empresa após ela declarar falência e ser adquirida pela ShowBiz Pizza.
 
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmBivC08lHC-ObSTXSCaTxFwOSKOilruW0twqWBEforxC7eiqz6zWmdpkBBcCt0gdYG9jUl82ANKq8wDmzonfEIKY5YRCZz4A3D07vcuaWn2GjCeA9bERDXYJYyB5ayqxEg8YmrA6tUXBX/s640-rw/nolan11.jpg)
 
 ## [Catalyst Technologies Capital Group](https://cattech.com/) (1981–1984)
 ![download](https://github.com/user-attachments/assets/b4240c8c-1020-4dbd-ab28-21f680653a9f)
@@ -63,6 +64,7 @@ Este é o primeiro processo judicial envolvendo um videogame na história. O aco
 * Descontinuada: 1984
 * Bushnell fundou a Androbot, uma empresa voltada para a produção de robôs domésticos interativos. A empresa não teve sucesso comercial, mas foi um dos primeiros esforços no desenvolvimento de robótica para o consumidor.
 
+![AA](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdrCYqJFaW8R-vTCBitv0Aab8vEtmax614KRWKTQLMXbJVWwmXjiAN_N6camamXmxQXhCwWWUtDeS2bodqbDJyKWen6-FezkFDM1T1xx08XPkhaZIuEgmuRipDrI8unLaX2eHEaoYmN17Z/s640-rw/nolan12.jpg)
 
 ## Axlon, Inc. (1985–1991)
 ![Ag_bear](https://github.com/user-attachments/assets/22b78867-0679-4c14-b3fb-4ea57d8478d2)
