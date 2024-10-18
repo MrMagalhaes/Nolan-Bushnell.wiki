@@ -10,19 +10,25 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 
 # Empresas Trabalhadas ou Fundadas
 
-## Ampex Corporation (1968–1971)
+## [Ampex Corporation](https://www.ampex.com/) (1968–1971)
+![download](https://github.com/user-attachments/assets/299e19f6-6545-4ce1-97db-25a9f04f5f57)
+
 * **Posição:** Engenheiro
 * Bushnell trabalhou na Ampex, uma empresa de eletrônicos especializada em sistemas de gravação de vídeo e áudio. Foi aqui que ele teve a primeira exposição à tecnologia de circuitos digitais e desenvolvimento de hardware, experiência que foi fundamental para sua carreira futura.
 
 
-## Atari, Inc. (1972–1978)
+## [Atari](https://atari.com/) (1972–1978)
+![download](https://github.com/user-attachments/assets/d69d48c1-9997-4ed3-8994-9bcf0a0a68d9)
+
 * **Co-fundador e CEO**
 * Fundada: 1972
 * Deixou a empresa: 1978
 * Junto com Ted Dabney, Bushnell cofundou a Atari, uma das empresas pioneiras na indústria dos videogames. A Atari lançou o famoso Pong e se tornou uma das maiores empresas de tecnologia e entretenimento da época. Bushnell deixou a empresa após vendê-la para a Warner Communications em 1976.
 
 
-## Chuck E. Cheese's Pizza Time Theatre (1977–1984)
+## [Chuck E. Cheese's Pizza Time Theatre](https://www.chuckecheese.com/) (1977–1984)
+![download](https://github.com/user-attachments/assets/8646be44-5471-4b38-928e-d0cb497cd55c)
+
 * **Fundador**
 * Fundada: 1977
 * Saiu: 1984 (empresa declarou falência)
