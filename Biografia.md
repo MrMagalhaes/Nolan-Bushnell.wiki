@@ -77,6 +77,8 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 
 
 ## uWink, Inc. (1999–2010)
+![UWink](https://github.com/user-attachments/assets/804b4c00-885c-486a-a9f3-f411246b1229)
+
 * **Fundador**
 * Fundada: 1999
 * Descontinuada: 2010
@@ -89,19 +91,22 @@ Bushnell foi chamado como consultor para ajudar a reformular a Atari em seus ano
 
 
 ## BrainRush (2012–atual)
+![download](https://github.com/user-attachments/assets/4bf69056-5f86-4fdd-9075-ececd3567702)
 * **Fundador**
 * Fundada: 2012
 * BrainRush é uma empresa educacional de tecnologia fundada por Bushnell, que desenvolve software de aprendizado baseado em jogos, com foco em neurociência e aprendizado rápido.
 
 
-## X2 Games (2018–2021)
+## [X2 Games](https://www.linkedin.com/company/x2-games/about/) (2018–2021)
+![images](https://github.com/user-attachments/assets/a7d28c06-19b5-44e3-ae36-ab3a86092931)
+
 * **Co-fundador**
 * Fundada: 2018
 * Deixou a empresa: 2021
 * Bushnell cofundou a X2 Games, uma empresa de desenvolvimento de jogos que mistura jogos digitais e físicos com tecnologias de inteligência artificial e realidade aumentada.
 
 
-## Modal VR (2016–atual)
+## [Modal VR](https://www.linkedin.com/company/modal-vr/) (2016–atual)
 * **Co-fundador**
 * Fundada: 2016
 * Bushnell é cofundador da Modal VR, uma empresa que desenvolve experiências de realidade virtual em grande escala, focadas principalmente em jogos e simulações interativas. A empresa se destaca por criar ambientes de realidade virtual sem fio e altamente imersivos.
