@@ -1,2 +1,93 @@
+# História
 
-# Biografia
+## Inicio da Vida
+Nolan Kay Bushnell nasceu em Clearfield, Utah, Estados Unidos em 1943. Ele sempre teve um fascínio por tecnologia e eletrônica, o que o levou a estudar engenharia elétrica na Universidade de Utah. Durante seu tempo como estudante universitário, Bushnell começou a desenvolver um interesse por jogos de arcade e computadores, tendo sido exposto aos primeiros conceitos de computação gráfica e jogos eletrônicos em um ambiente acadêmico.
+
+
+## Inicio da Carreira
+Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de ser contratado pela Disney, mas a empresa não tinha o hábito de contratar recém-formados. Em vez disso, Bushnell trabalhou como engenheiro elétrico na Ampex. Na Ampex, ele conheceu o colega Ted Dabney e descobriu que eles tinham um interesse comum. Bushnell compartilhou sua ideia de uma pizzaria cheia de videogames com Dabney, e levou Dabney ao laboratório de informática do Laboratório de Inteligência Artificial de Stanford para mostrar-lhe a Spacewar.
+
+
+# Empresas Trabalhadas ou Fundadas
+
+## Ampex Corporation (1968–1971)
+* **Posição:** Engenheiro
+* Bushnell trabalhou na Ampex, uma empresa de eletrônicos especializada em sistemas de gravação de vídeo e áudio. Foi aqui que ele teve a primeira exposição à tecnologia de circuitos digitais e desenvolvimento de hardware, experiência que foi fundamental para sua carreira futura.
+
+
+## Atari, Inc. (1972–1978)
+* **Co-fundador e CEO**
+* Fundada: 1972
+* Deixou a empresa: 1978
+* Junto com Ted Dabney, Bushnell cofundou a Atari, uma das empresas pioneiras na indústria dos videogames. A Atari lançou o famoso Pong e se tornou uma das maiores empresas de tecnologia e entretenimento da época. Bushnell deixou a empresa após vendê-la para a Warner Communications em 1976.
+
+
+## Chuck E. Cheese's Pizza Time Theatre (1977–1984)
+* **Fundador**
+* Fundada: 1977
+* Saiu: 1984 (empresa declarou falência)
+* Bushnell fundou o Chuck E. Cheese's Pizza Time Theatre, um conceito inovador que combinava restaurante com entretenimento ao vivo de animatrônicos e videogames de arcade. A empresa foi a primeira do tipo a oferecer uma experiência completa de entretenimento familiar. Bushnell deixou a empresa após ela declarar falência e ser adquirida pela ShowBiz Pizza.
+
+
+## Catalyst Technologies (1981–1984)
+* Fundador
+* Fundada: 1981
+* Um dos primeiros incubadores de startups do Vale do Silício, a Catalyst Technologies foi fundada por Bushnell para apoiar e financiar projetos de * tecnologia inovadora. A empresa ajudou a lançar várias startups de tecnologia na época.
+
+
+## Androbot, Inc. (1982–1984)
+* Fundador
+* Fundada: 1982
+* Descontinuada: 1984
+* Bushnell fundou a Androbot, uma empresa voltada para a produção de robôs domésticos interativos. A empresa não teve sucesso comercial, mas foi um dos primeiros esforços no desenvolvimento de robótica para o consumidor.
+
+
+## Axlon, Inc. (1985–1991)
+* Fundador
+* Fundada: 1985
+* Vendida: 1991
+* A Axlon foi uma das empresas mais bem-sucedidas da Catalyst Technologies. Ela produzia brinquedos interativos e eletrônicos, incluindo brinquedos como os AG Bear, que eram programáveis e interativos. A Axlon foi eventualmente vendida para a Hasbro.
+
+
+## Etak, Inc. (1983–1989)
+* **Co-fundador**
+* Fundada: 1983
+* Vendida: 1989
+* Bushnell cofundou a Etak, uma empresa de mapeamento digital e sistemas de navegação. A tecnologia de mapas da Etak foi pioneira e precursora dos sistemas modernos de GPS e mapeamento digital. A empresa foi vendida para a News Corporation em 1989.
+
+
+ByVideo, Inc. (1984–meados dos anos 1980)
+**Fundador**
+* Fundada: 1984
+* A ByVideo foi uma empresa criada por Bushnell para desenvolver terminais de vídeo interativos para fazer compras remotas e pagamentos. Embora inovadora, a empresa não teve sucesso comercial.
+
+
+## uWink, Inc. (1999–2010)
+**Fundador**
+* Fundada: 1999
+* Descontinuada: 2010
+* uWink foi um restaurante tecnológico fundado por Bushnell que usava mesas interativas com touchscreen para permitir que os clientes pedissem suas refeições e jogassem jogos enquanto esperavam. O conceito não alcançou grande sucesso, e a empresa foi descontinuada.
+
+
+## Atari, SA (Consultoria) (2010s)
+**Consultor**
+Bushnell foi chamado como consultor para ajudar a reformular a Atari em seus anos mais recentes, embora seu papel tenha sido mais consultivo do que executivo.
+
+
+## BrainRush (2012–atual)
+* **Fundador**
+* Fundada: 2012
+* BrainRush é uma empresa educacional de tecnologia fundada por Bushnell, que desenvolve software de aprendizado baseado em jogos, com foco em neurociência e aprendizado rápido.
+
+
+## X2 Games (2018–2021)
+* **Co-fundador**
+* Fundada: 2018
+* Deixou a empresa: 2021
+* Bushnell cofundou a X2 Games, uma empresa de desenvolvimento de jogos que mistura jogos digitais e físicos com tecnologias de inteligência artificial e realidade aumentada.
+
+
+## Modal VR (2016–atual)
+* **Co-fundador**
+* Fundada: 2016
+* Bushnell é cofundador da Modal VR, uma empresa que desenvolve experiências de realidade virtual em grande escala, focadas principalmente em jogos e simulações interativas. A empresa se destaca por criar ambientes de realidade virtual sem fio e altamente imersivos.
