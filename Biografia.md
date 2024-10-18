@@ -35,13 +35,17 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 * Bushnell fundou o Chuck E. Cheese's Pizza Time Theatre, um conceito inovador que combinava restaurante com entretenimento ao vivo de animatrônicos e videogames de arcade. A empresa foi a primeira do tipo a oferecer uma experiência completa de entretenimento familiar. Bushnell deixou a empresa após ela declarar falência e ser adquirida pela ShowBiz Pizza.
 
 
-## Catalyst Technologies (1981–1984)
+## [Catalyst Technologies](https://cattech.com/) (1981–1984)
+![download](https://github.com/user-attachments/assets/b4240c8c-1020-4dbd-ab28-21f680653a9f)
+
 * Fundador
 * Fundada: 1981
 * Um dos primeiros incubadores de startups do Vale do Silício, a Catalyst Technologies foi fundada por Bushnell para apoiar e financiar projetos de * tecnologia inovadora. A empresa ajudou a lançar várias startups de tecnologia na época.
 
 
-## Androbot, Inc. (1982–1984)
+## [Androbot](http://www.theoldrobots.com/bob.html) (1982–1984)
+![andlogo](https://github.com/user-attachments/assets/0c10ab93-e689-4360-b93a-14c50e3710bc)
+
 * **Fundador**
 * Fundada: 1982
 * Descontinuada: 1984
