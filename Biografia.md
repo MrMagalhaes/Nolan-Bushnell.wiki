@@ -40,7 +40,7 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 
 * Fundador
 * Fundada: 1981
-* Um dos primeiros incubadores de startups do Vale do Silício, a Catalyst Technologies foi fundada por Bushnell para apoiar e financiar projetos de * tecnologia inovadora. A empresa ajudou a lançar várias startups de tecnologia na época.
+* Um dos primeiros incubadores de startups do Vale do Silício, a Catalyst Technologies foi fundada por Bushnell para apoiar e financiar projetos de tecnologia inovadora. A empresa ajudou a lançar várias startups de tecnologia na época.
 
 
 ## [Androbot](http://www.theoldrobots.com/bob.html) (1982–1984)
