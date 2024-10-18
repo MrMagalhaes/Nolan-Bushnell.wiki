@@ -5,3 +5,4 @@
 * https://www.crunchbase.com/person/nolan-bushnell
 * https://www.crunchbase.com/organization/brainrush
 * https://www.gameblast.com.br/2018/03/magnavox-odyssey-primeiro-videogame.html
+* https://www.linkedin.com/in/nolanbushnell/details/honors/
