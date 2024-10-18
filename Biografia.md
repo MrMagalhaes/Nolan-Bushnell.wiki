@@ -107,6 +107,8 @@ Bushnell foi chamado como consultor para ajudar a reformular a Atari em seus ano
 
 
 ## [Modal VR](https://www.linkedin.com/company/modal-vr/) (2016–atual)
+![modal_vr_logo](https://github.com/user-attachments/assets/42c2a20d-43ac-46e7-b3fe-5cf0ea705226)
+
 * **Co-fundador**
 * Fundada: 2016
 * Bushnell é cofundador da Modal VR, uma empresa que desenvolve experiências de realidade virtual em grande escala, focadas principalmente em jogos e simulações interativas. A empresa se destaca por criar ambientes de realidade virtual sem fio e altamente imersivos.
