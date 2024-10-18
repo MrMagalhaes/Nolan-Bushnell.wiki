@@ -1,4 +1,4 @@
-# Prêmios ganhos
+# Prêmios ganhos e Reconhecimentos
 
  ## Academy of Interactive Arts and Sciences (AIAS) Hall of Fame – 2010 
 
@@ -6,6 +6,8 @@
 
  ## British Academy of Film and Television Arts (BAFTA) - 2009
 * Concederam a Bushnell o Fellowship Award, sua mais alta honra, em reconhecimento à sua influência no desenvolvimento dos videogames como forma de entretenimento.
+
+![BRI](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuu7RbBN43YB4ptoCfn3FVlXZO9VxQ9L13VXfuCg97zmrKbCuUf0dTTzrz2M9Ma-2rqAVmznjgiak1pdryFaOmCcosbvOGSw53eEhLLmjyDalOkMGmLsw1UurAGzSxFjqX6wzNfat3ZDo6/s640-rw/nolan5.jpg)
 
 ## Video Game Hall of Fame (International Center for the History of Electronic Games) – 2010
 
