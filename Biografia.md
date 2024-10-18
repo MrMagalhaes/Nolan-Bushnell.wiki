@@ -35,7 +35,7 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 * Bushnell fundou o Chuck E. Cheese's Pizza Time Theatre, um conceito inovador que combinava restaurante com entretenimento ao vivo de animatrônicos e videogames de arcade. A empresa foi a primeira do tipo a oferecer uma experiência completa de entretenimento familiar. Bushnell deixou a empresa após ela declarar falência e ser adquirida pela ShowBiz Pizza.
 
 
-## [Catalyst Technologies](https://cattech.com/) (1981–1984)
+## [Catalyst Technologies Capital Group](https://cattech.com/) (1981–1984)
 ![download](https://github.com/user-attachments/assets/b4240c8c-1020-4dbd-ab28-21f680653a9f)
 
 * Fundador
@@ -53,6 +53,8 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 
 
 ## Axlon, Inc. (1985–1991)
+![Ag_bear](https://github.com/user-attachments/assets/22b78867-0679-4c14-b3fb-4ea57d8478d2)
+
 * **Fundador**
 * Fundada: 1985
 * Vendida: 1991
@@ -60,6 +62,8 @@ Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de
 
 
 ## Etak, Inc. (1983–1989)
+![download](https://github.com/user-attachments/assets/6b7e206d-a4c3-4e09-82c1-b04556fd4568)
+
 * **Co-fundador**
 * Fundada: 1983
 * Vendida: 1989
