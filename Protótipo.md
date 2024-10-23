@@ -24,3 +24,68 @@ Apresentar uma mensagem temporária sobre o Nolan Bushnell
 - Classe/Atributo: duration, onComplete  
 
 ***
+## Tela Biografia
+
+![NB-0 5](https://github.com/user-attachments/assets/3159f048-c24c-4582-80ea-b92d0539a5e7)
+
+### **Finalidade da Tela:** 
+Exibir informações biográficas sobre Nolan Bushnell em duas seções, com imagens e textos descritivos.
+
+## Widgets Utilizados:
+### Container principal (Scaffold): 
+- Base da tela.
+### AppBar:
+- Exibe o título da página ("Biografia").
+### Column:
+- Organiza os blocos de conteúdo (imagens e textos) de forma vertical.
+### Row:
+- Contém a imagem e o texto associados.
+### Image:
+- Para exibir a foto de Nolan Bushnell (imagem 1 e imagem 2).
+### Expanded:
+- Para ajustar as imagens dentro da linha e manter responsividade.
+### Text: 
+- Para exibir as informações biográficas, utilizando dados dinâmicos.
+
+***
+## Tela Atari
+
+![NB-1](https://github.com/user-attachments/assets/196c51ea-1c76-46ac-a761-d4d2215e9fc7)
+
+
+### **Finalidade da Tela:**
+Apresentar a história da Atari, destacando eventos importantes
+## Widgets Utilizados:
+
+### AppBar com anos trabalhados na Atari:
+- Widget: AppBar com TabBar
+- Classe/Atributo: tabs, onTap (para controlar os anos de 1972 a 1978).
+### Texto de Destaques do Ano: "1º Processo de games da história"
+- Widget: Text
+- Classe/Atributo: style, textAlign.
+### Imagens dos Eventos:
+- Widget: Image.asset ou Image.network
+- Classe/Atributo: src, width, height.
+### Conteúdo Principal:
+- Widget: Column ou ListView
+- Classe/Atributo: children (para a lista de textos e imagens).
+
+***
+## Tela Chuck E. Cheese's
+![NB-2](https://github.com/user-attachments/assets/8b07d50e-e745-4a98-96d6-814c780b6533)
+
+
+
+
+
+***
+## Tela Empresas
+![NB-3](https://github.com/user-attachments/assets/de3ac434-5a13-4898-b84e-fdf18d4dcaa6)
+
+
+
+
+
+***
+## Tela Prêmios e Reconhecimentos
+![NB-4](https://github.com/user-attachments/assets/b3bf1c01-b9d3-42b1-9e5c-90577dd2b2f0)
