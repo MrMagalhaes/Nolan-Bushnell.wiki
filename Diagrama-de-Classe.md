@@ -1,2 +1,5 @@
+# Estudo de Casos
+No diagrama de classe do aplicativo sobre o Nolan Bushnell, elaboramos varias telas, como a biografia dele, as diversas empresas que fundou ou comandou e seus prêmios e reconhecimentos. Na biografia possui algumas informações importantes, como onde nasceu, o ano e sua paixão por tecnologia Na tela sobre a Atari falará sobre como ele junto com o socio fundaram uma das maiores empresas de jogos da época e sobre o primeiro processo judicial sobre jogos na história e fotos que auxiliaram na visualização. Na tela destinada ao Chuck E.Cheese falará sobre como ele tentou juntar o jogar com um restaurante e o sucesso que foi estabelecendo um novo recorde e como o restaurante serviu de inspiração para a elaboração de outro jogo muito posteriormente. Na parte destinada às empresas será sobre as outras além da Atari e a Chuck Cheese, vai desde engenharia de som até brinquedos infantis. E por fim uma parte destinada aos prêmios relacionados a jogos, tecnologia e a engenharia.
+
 # Diagrama
 ![Dc-NB](https://github.com/user-attachments/assets/b51f03fc-6f36-4920-9398-ab49b42be91f)
