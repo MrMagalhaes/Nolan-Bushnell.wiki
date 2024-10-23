@@ -58,8 +58,12 @@ Apresentar a história da Atari, destacando eventos importantes
 ## Widgets Utilizados:
 
 ### AppBar com anos trabalhados na Atari:
-- Widget: AppBar com TabBar
-- Classe/Atributo: tabs, onTap (para controlar os anos de 1972 a 1978).
+- Widget: AppBar
+- Classe/Atributo: leading (para adicionar o botão de seta).
+- Função: Navigator.pop() para voltar à tela anterior.
+### Logo da Atari como Botão:
+- Widget: GestureDetector envolvendo um Image.asset ou network.
+- Classe/Atributo: onTap (para redirecionar o usuário para o site).
 ### Texto de Destaques do Ano: "1º Processo de games da história"
 - Widget: Text
 - Classe/Atributo: style, textAlign.
@@ -72,8 +76,24 @@ Apresentar a história da Atari, destacando eventos importantes
 
 ***
 ## Tela Chuck E. Cheese's
+
 ![NB-2](https://github.com/user-attachments/assets/8b07d50e-e745-4a98-96d6-814c780b6533)
 
+## Objetivo: 
+Mostrar a evolução da franquia Chuck E. Cheese, com imagens e uma referência ao jogo Five Nights at Freddy's.
+
+## Container principal (Scaffold): 
+- Base da tela.
+## AppBar: 
+- Exibe o título com as datas "1977" e "1984".
+## Column:
+- Organiza os elementos verticais.
+## Row: 
+- Para organizar as imagens lado a lado.
+## Image: 
+- Exibe as imagens da evolução da franquia.
+## Text: 
+- Descrição abaixo das imagens, com relação ao Five Nights at Freddy's.
 
 
 
