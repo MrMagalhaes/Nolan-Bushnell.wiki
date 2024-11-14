@@ -1,7 +1,7 @@
 # Codigos
 
 ## Main/Introdução
-
+``` Dart
 import 'package:flutter/material.dart';
 import 'biography.dart';
 
@@ -157,11 +157,11 @@ class _LoadingScreenState extends State<LoadingScreen>
     );
   }
 }
-
+```
 ***
 
 ## Biografia ou Biography(Porque somos chiques)
-
+``` Dart
 import 'package:flutter/material.dart';
 import 'Atari.dart';
 
@@ -264,10 +264,10 @@ class BiographyScreen extends StatelessWidget {
     );
   }
 }
-
+```
 ***
 ## Atari
-
+``` Dart
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'Pizza.dart';
@@ -275,7 +275,7 @@ import 'Pizza.dart';
 class AtariScreen extends StatelessWidget {
   // Função para abrir um link externo
   void _launchURL() async {
-    const url = 'https://www.atari.com'; // Substitua com o link desejado
+    const url = 'https://www.atari.com';
     if (await canLaunch(url)) {
       await launch(url);
     } else {
@@ -475,6 +475,485 @@ class AtariScreen extends StatelessWidget {
                   width: 200,
                   height: 200,
                 ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+```
+
+## Pizza
+
+import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'Empresas.dart';
+
+class PizzaScreen extends StatelessWidget {
+  // Função para abrir o link da pizzaria
+  void _launchURL() async {
+    const url = 'https://www.chuckecheese.com';
+    if (await canLaunch(url)) {
+      await launch(url);
+    } else {
+      throw 'Não foi possível abrir o link $url';
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.grey[300],
+        elevation: 0,
+        automaticallyImplyLeading: false,
+        title: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            IconButton(
+              icon: Icon(Icons.arrow_back_ios, color: Colors.black),
+              onPressed: () {
+                Navigator.pop(context); // Navegação para a tela anterior
+              },
+            ),
+            Row(
+              children: [
+                Text(
+                  '1977',
+                  style: TextStyle(
+                    color: Colors.black,
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                SizedBox(width: 10),
+                GestureDetector(
+                  onTap: _launchURL,
+                  child: Image.network(
+                    'https://www.dropbox.com/scl/fi/movqw5n14ubejxbuhkbn4/Chuck_E_Cheese_Logo-removebg-preview.png?rlkey=cme9dvdz3lusbg5mwz8rs45pl&st=9u6n0fdh&raw=1',
+                    width: 55,
+                    height: 55,
+                  ),
+                ),
+                SizedBox(width: 10),
+                Text(
+                  '1984',
+                  style: TextStyle(
+                    color: Colors.black,
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ],
+            ),
+            IconButton(
+              icon: Icon(Icons.arrow_forward_ios, color: Colors.black),
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => EmpresasScreen()),
+                ); // Adicione a navegação para a próxima tela aqui
+              },
+            ),
+          ],
+        ),
+      ),
+      body: SingleChildScrollView(
+        child: Container(
+          color: Colors.grey[100],
+          padding: EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  Image.network(
+                    'https://www.dropbox.com/scl/fi/sqb40din8du88bdq1b5ai/nolan11.webp?rlkey=x1asyj35b0st43gd8prjoumc0&st=6pd5co88&raw=1',
+                    width: 150,
+                    height: 100,
+                    fit: BoxFit.cover,
+                  ),
+                  Image.network(
+                    'https://www.dropbox.com/scl/fi/rqxjuivt84x39x1453i0w/unnamed.jpg?rlkey=ok2g9x5qyk7j3dl9mfvxxae9a&st=ui4nbs80&raw=1',
+                    width: 150,
+                    height: 100,
+                    fit: BoxFit.cover,
+                  ),
+                ],
+              ),
+              SizedBox(height: 10),
+              // Caixas de texto após as duas fotos
+              Container(
+                padding: EdgeInsets.all(12),
+                margin: EdgeInsets.symmetric(vertical: 8),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(10),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withOpacity(0.1),
+                      blurRadius: 5,
+                      offset: Offset(0, 3),
+                    ),
+                  ],
+                ),
+                child: Text(
+                  'Em 1977, a empresa Chuck E. Cheese foi criada para misturar pizza e entretenimento.',
+                  style: TextStyle(
+                    color: Colors.black,
+                    fontSize: 14,
+                    fontWeight: FontWeight.normal,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+              ),
+              Container(
+                padding: EdgeInsets.all(12),
+                margin: EdgeInsets.symmetric(vertical: 8),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(10),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withOpacity(0.1),
+                      blurRadius: 5,
+                      offset: Offset(0, 3),
+                    ),
+                  ],
+                ),
+                child: Text(
+                  'Foi a primeira franquia a usar animatrônicos como parte de sua proposta.',
+                  style: TextStyle(
+                    color: Colors.black,
+                    fontSize: 14,
+                    fontWeight: FontWeight.normal,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+              ),
+              Container(
+                padding: EdgeInsets.all(12),
+                margin: EdgeInsets.symmetric(vertical: 8),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(10),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withOpacity(0.1),
+                      blurRadius: 5,
+                      offset: Offset(0, 3),
+                    ),
+                  ],
+                ),
+                child: Text(
+                  'Bushnell deixou a empresa após ela declarar falência e ser adquirida pela ShowBiz Pizza.',
+                  style: TextStyle(
+                    color: Colors.black,
+                    fontSize: 14,
+                    fontWeight: FontWeight.normal,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+              ),
+              SizedBox(height: 10),
+              Text(
+                'Chuck E. Cheese\'s foi uma das inspirações para o jogo',
+                style: TextStyle(
+                  color: Colors.black,
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                ),
+                textAlign: TextAlign.center,
+              ),
+              SizedBox(height: 10),
+              Image.network(
+                'https://www.dropbox.com/scl/fi/45x9jr88jdsiwpesuv4bz/263974.jpg?rlkey=pv9q4nddjfgkd78zl24f7ce4q&st=roptxxmx&raw=1',
+                width: double.infinity,
+                height: 180,
+                fit: BoxFit.cover,
+              ),
+              SizedBox(height: 5),
+              Text(
+                'Five Nights at Freddy\'s',
+                style: TextStyle(
+                  color: Colors.black54,
+                  fontSize: 16,
+                  fontStyle: FontStyle.italic,
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+```
+***
+
+## Empresas
+
+import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'Premios.dart';
+
+class EmpresasScreen extends StatefulWidget {
+  @override
+  _EmpresasScreenState createState() => _EmpresasScreenState();
+}
+
+class _EmpresasScreenState extends State<EmpresasScreen> {
+  int currentIndex = 0;
+  final List<Map<String, dynamic>> empresas = [
+    {
+      'nome': 'AMPEX',
+      'logo':
+          'https://www.dropbox.com/scl/fi/fo8l7cnr78h22c3lzqogn/377977607-299e19f6-6545-4ce1-97db-25a9f04f5f57-removebg-preview.png?rlkey=jgbsr4kpnlv1jyukrc0l6ybbj&st=dkd2g99s&raw=1',
+      'url': 'https://www.ampex.com',
+      'descricao':
+          'empresa empresa\nempresa empresa\nempresa empresa\nempresa empresa',
+    },
+    {
+      'nome': 'CATALYST',
+      'logo': 'https://www.dropbox.com/s/...',
+      'url': 'https://www.catalyst.com',
+      'descricao':
+          'empresa empresa\nempresa empresa\nempresa empresa\nempresa empresa',
+    },
+    {
+      'nome': 'CATALYST',
+      'logo': 'https://www.dropbox.com/s/...',
+      'url': 'https://www.catalyst.com',
+      'descricao':
+          'empresa empresa\nempresa empresa\nempresa empresa\nempresa empresa',
+    },
+    {
+      'nome': 'CATALYST',
+      'logo': 'https://www.dropbox.com/s/...',
+      'url': 'https://www.catalyst.com',
+      'descricao':
+          'empresa empresa\nempresa empresa\nempresa empresa\nempresa empresa',
+    },
+  ];
+
+  void _launchURL(String url) async {
+    if (await canLaunch(url)) {
+      await launch(url);
+    } else {
+      throw 'Não foi possível abrir o link $url';
+    }
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _startAutoSwitch();
+  }
+
+  void _startAutoSwitch() {
+    Future.delayed(Duration(seconds: 5), () {
+      if (mounted) {
+        setState(() {
+          currentIndex = (currentIndex + 2) % empresas.length;
+        });
+        _startAutoSwitch(); // Chama novamente para manter o ciclo
+      }
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.grey[300],
+        elevation: 0,
+        leading: IconButton(
+          icon: Icon(Icons.arrow_back, color: Colors.black),
+          onPressed: () {
+            Navigator.pop(context); // Retorna para a tela Pizza
+          },
+        ),
+        title: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              'Empresas',
+              style: TextStyle(
+                  color: Colors.black,
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold),
+            ),
+            SizedBox(width: 10),
+            Icon(Icons.apartment, color: Colors.black, size: 30),
+          ],
+        ),
+        actions: [
+          IconButton(
+            icon: Icon(Icons.arrow_forward, color: Colors.black),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => PremiosScreen()),
+              ); // Adicione a navegação para a próxima tela aqui
+            },
+          ),
+        ],
+      ),
+      body: Container(
+        color: Colors.brown[200],
+        padding: EdgeInsets.all(16),
+        child: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: List.generate(2, (index) {
+                  int empresaIndex = (currentIndex + index) % empresas.length;
+                  return GestureDetector(
+                    onTap: () => _launchURL(empresas[empresaIndex]['url']),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Image.network(
+                          empresas[empresaIndex]['logo'],
+                          width: 100,
+                          height: 80,
+                          fit: BoxFit.contain,
+                        ),
+                        SizedBox(height: 10),
+                        Text(
+                          empresas[empresaIndex]['descricao'],
+                          style: TextStyle(color: Colors.black, fontSize: 14),
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  );
+                }),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  void dispose() {
+    super.dispose();
+    // Limpeza de qualquer recurso se necessário
+  }
+}
+```
+***
+## Prêmios
+import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+class PremiosScreen extends StatefulWidget {
+  @override
+  _PremiosScreenState createState() => _PremiosScreenState();
+}
+
+class _PremiosScreenState extends State<PremiosScreen> {
+  int currentIndex = 0;
+  final List<Map<String, dynamic>> premios = [
+    {
+      'nome': 'IEEE Masaru Ibuka Award',
+      'imagem': 'https://www.dropbox.com/scl/fi/sampleaward1.png?raw=1',
+      'descricao': 'prêmios prêmios\nprêmios prêmios',
+    },
+    {
+      'nome': 'Exemplo de Prêmio 2',
+      'imagem': 'https://www.dropbox.com/scl/fi/sampleaward2.png?raw=1',
+      'descricao': 'prêmios prêmios\nprêmios prêmios',
+    },
+    // Adicione mais prêmios aqui
+  ];
+
+  @override
+  void initState() {
+    super.initState();
+    _startAutoSwitch();
+  }
+
+  void _startAutoSwitch() {
+    Future.delayed(Duration(seconds: 5), () {
+      if (mounted) {
+        setState(() {
+          currentIndex = (currentIndex + 2) % premios.length;
+        });
+        _startAutoSwitch();
+      }
+    });
+  }
+
+  void _restartApp() {
+    Navigator.of(context).pushNamedAndRemoveUntil('/', (route) => false);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.grey[300],
+        elevation: 0,
+        leading: IconButton(
+          icon: Icon(Icons.arrow_back, color: Colors.black),
+          onPressed: () {
+            Navigator.pop(context); // Volta para a tela anterior
+          },
+        ),
+        title: Text(
+          'Prêmios e Reconhecimentos',
+          style: TextStyle(
+            color: Colors.black,
+            fontSize: 24,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+        actions: [
+          IconButton(
+            icon: Icon(Icons.restart_alt, color: Colors.black),
+            onPressed: _restartApp,
+          ),
+        ],
+      ),
+      body: Container(
+        color: Colors.brown[800],
+        padding: EdgeInsets.all(16),
+        child: Center(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: List.generate(2, (index) {
+                  int premioIndex = (currentIndex + index) % premios.length;
+                  return Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Image.network(
+                        premios[premioIndex]['imagem'],
+                        width: 100,
+                        height: 100,
+                        fit: BoxFit.contain,
+                      ),
+                      SizedBox(height: 10),
+                      Text(
+                        premios[premioIndex]['descricao'],
+                        style: TextStyle(color: Colors.white, fontSize: 14),
+                        textAlign: TextAlign.center,
+                      ),
+                    ],
+                  );
+                }),
               ),
             ],
           ),
