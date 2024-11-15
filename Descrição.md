@@ -1,6 +1,6 @@
 # Codigos
 # Conceito básico
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neste aplicativo, que funciona como praticamente como uma wiki bibliográfica de Nolan Bushnell, e utilizado de forma principal a criação das paginas por Classes, onde as classes são criadas com seus respectivos atributos (Texto de cada pagina, imagem de cada pagina e etc.) e depois essas classes são "construídas". Outro grande recurso utilizado também foi os widgets já prontos do Flutter, como os container. Agora mais abaixo, terá uma breve explicação de como o código funciona e junto disso o motivo daquilo.
+Neste aplicativo, que funciona como praticamente como uma wiki bibliográfica de Nolan Bushnell, e utilizado de forma principal a criação das paginas por Classes, onde as classes são criadas com seus respectivos atributos (Texto de cada pagina, imagem de cada pagina e etc.) e depois essas classes são "construídas". Outro grande recurso utilizado também foi os widgets já prontos do Flutter, como os container. Agora mais abaixo, terá uma breve explicação de como o código funciona e junto disso o motivo daquilo.
 
 ## Main/Introdução
 ``` Dart
@@ -160,8 +160,8 @@ class _LoadingScreenState extends State<LoadingScreen>
   }
 }
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta parte, como o titulo já diz e a introdução do aplicativo. Primeiramente e declarado a classe que vai servir como tela de transição para o aplicativo, ou seja, contendo texto, imagens (com links) e um subtítulo. Depois essa classe e instanciada e todo o conteúdo dela e definido e carregada e após isso, se inicia os códigos de navegação.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Com o início da navegação, uma animação começa, trocando para a primeira tela do aplicativo enquanto a pagina de transição desaparece de forma animada. Depois disso, e criado a estrutura básica da página, com a criação de um container (de forma similar pode ser pensado como uma caixa que pode ser decorada, aumentada e etc) e em junção disso os elementos dessa página são construídos pouco a pouco. 
+Nesta parte, como o titulo já diz e a introdução do aplicativo. Primeiramente e declarado a classe que vai servir como tela de transição para o aplicativo, ou seja, contendo texto, imagens (com links) e um subtítulo. Depois essa classe e instanciada e todo o conteúdo dela e definido e carregada e após isso, se inicia os códigos de navegação.<br>
+Com o início da navegação, uma animação começa, trocando para a primeira tela do aplicativo enquanto a pagina de transição desaparece de forma animada. Depois disso, e criado a estrutura básica da página, com a criação de um container (de forma similar pode ser pensado como uma caixa que pode ser decorada, aumentada e etc) e em junção disso os elementos dessa página são construídos pouco a pouco. 
 ***
 
 ## Biografia ou Biography(Porque somos chiques)
@@ -269,7 +269,7 @@ class BiographyScreen extends StatelessWidget {
   }
 }
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Uma das primeiras páginas, aqui se começa a ver também sendo utilizado elementos básicos do Flutter (como a AppBar junto com suas modificações) e os botões de navegações pelas paginas aparecerem, no qual possuem também suas próprias configurações e um método para quando ele for pressionado, iniciar a navegação para a respectiva pagina (mesmo método que e utilizado nas outras paginas principais).<br>
+Uma das primeiras páginas, aqui se começa a ver também sendo utilizado elementos básicos do Flutter (como a AppBar junto com suas modificações) e os botões de navegações pelas paginas aparecerem, no qual possuem também suas próprias configurações e um método para quando ele for pressionado, iniciar a navegação para a respectiva pagina (mesmo método que e utilizado nas outras paginas principais).<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Após isso aparece o primeiro elemento (Container novamente) com seus elementos dentro (dando a aparência principal do aplicativo) e depois disso são chamados elementos da classe anterior criada. Por ultimo se tem a aparição do "child" que vai estar abrigando os últimos elementos aparentes, que são uma imagem e texto.
 
 ***
@@ -491,7 +491,7 @@ class AtariScreen extends StatelessWidget {
   }
 }
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta página se apresenta também elementos básicos de UI, começando com uma AppBar personalizada em um estilo retrô, que inclui botões de navegação para outras páginas, cada um configurado com seu próprio método de navegação. Em seguida, temos um Container que encapsula elementos visuais principais do app, com cores e imagens que recriam o espírito da Atari.<br>
+Nesta página se apresenta também elementos básicos de UI, começando com uma AppBar personalizada em um estilo retrô, que inclui botões de navegação para outras páginas, cada um configurado com seu próprio método de navegação. Em seguida, temos um Container que encapsula elementos visuais principais do app, com cores e imagens que recriam o espírito da Atari.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Vários elementos de texto e imagens são exibidos em colunas e linhas, construindo o visual da tela e trazendo informações sobre a história da Atari e de seus fundadores. Por fim, um "child" com imagens e texto completa o layout da página.
 
 ## Pizza
@@ -703,7 +703,7 @@ class PizzaScreen extends StatelessWidget {
 }
 
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Esta pagina interativa começa contar um pouco da história da franquia de pizzarias Chuck E. Cheese. A página começa com uma AppBar personalizada que inclui botões de navegação para voltar e avançar entre páginas, além de uma faixa com as datas importantes (1977 e 1984) e o logotipo da franquia. O logotipo é clicável, e ao ser pressionado, abre o site do Chuck E. Cheese em um navegador externo usando o método _launchURL().<br>
+Esta pagina interativa começa contar um pouco da história da franquia de pizzarias Chuck E. Cheese. A página começa com uma AppBar personalizada que inclui botões de navegação para voltar e avançar entre páginas, além de uma faixa com as datas importantes (1977 e 1984) e o logotipo da franquia. O logotipo é clicável, e ao ser pressionado, abre o site do Chuck E. Cheese em um navegador externo usando o método _launchURL().<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Logo após a AppBar, temos um SingleChildScrollView com um Container que organiza a estrutura principal da tela. No corpo da página, há duas imagens que retratam a história da marca, dispostas em uma Row. Em seguida, há caixas de texto estilizadas com bordas arredondadas e sombra leve, cada uma contendo curiosidades sobre a franquia Chuck E. Cheese, como sua fundação em 1977 para unir pizza e entretenimento e o uso pioneiro de animatrônicos.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Além das caixas de texto, há uma seção final com uma imagem do famoso jogo "Five Nights at Freddy’s", inspirada pela estética da franquia Chuck E. Cheese. O texto "Five Nights at Freddy’s" aparece logo abaixo da imagem, em itálico, adicionando um toque de estilo e contexto.<br>
 
@@ -784,10 +784,11 @@ class _EmpresasScreenState extends State<EmpresasScreen> {
   ];
 
   void _launchURL(String url) async {
-    if (await canLaunch(url)) {
+    if (url.isNotEmpty && await canLaunch(url)) {
       await launch(url);
     } else {
-      throw 'Não foi possível abrir o link $url';
+      // URL vazia ou inválida
+      print('Não foi possível abrir o link $url');
     }
   }
 
@@ -841,7 +842,7 @@ class _EmpresasScreenState extends State<EmpresasScreen> {
               Navigator.push(
                 context,
                 MaterialPageRoute(builder: (context) => PremiosScreen()),
-              ); // Adicione a navegação para a próxima tela aqui
+              ); // Navegação para a próxima tela
             },
           ),
         ],
@@ -857,17 +858,24 @@ class _EmpresasScreenState extends State<EmpresasScreen> {
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: List.generate(2, (index) {
                   int empresaIndex = (currentIndex + index) % empresas.length;
+                  final empresa = empresas[empresaIndex];
+
                   return GestureDetector(
-                    onTap: () => _launchURL(empresas[empresaIndex]['url']),
+                    onTap: empresa['url'] != null && empresa['url']!.isNotEmpty
+                        ? () => _launchURL(empresa['url'])
+                        : null,
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Image.network(
-                          empresas[empresaIndex]['logo'],
-                          width: 100,
-                          height: 80,
-                          fit: BoxFit.contain,
-                        ),
+                        empresa['logo'] != null
+                            ? Image.network(
+                                empresa['logo'],
+                                width: 100,
+                                height: 80,
+                                fit: BoxFit.contain,
+                              )
+                            : Icon(Icons.image_not_supported, size: 80),
+                        Text(empresa['nome'] ?? ''),
                       ],
                     ),
                   );
@@ -887,11 +895,12 @@ class _EmpresasScreenState extends State<EmpresasScreen> {
   }
 }
 
+
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Esta pagina exibe diversas informações sobre diversas empresas que Bushnell já participou. A tela inclui uma AppBar customizada, que tem o título “Empresas” junto a um ícone de prédio, estilizando a interface de forma visualmente agradável. A AppBar também apresenta botões de navegação: um para voltar à tela anterior e outro para avançar à próxima página, que é a tela de prêmios (`PremiosScreen`).<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O conteúdo principal da tela é um `Container` com fundo marrom claro, onde os detalhes das empresas são exibidos no centro da tela. Cada empresa contém um nome, logotipo, link URL, e uma breve descrição. Estas informações estão armazenadas em uma lista de mapas (`List<Map<String, dynamic>>`).<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Na tela, são mostradas duas empresas por vez, e um temporizador automático muda a exibição para as próximas duas empresas a cada 5 segundos, criando um efeito de rotação cíclica contínua. A função `_startAutoSwitch()` controla essa rotação, e o `setState()` é chamado para atualizar o índice de exibição (`currentIndex`), mantendo o ciclo ativo enquanto o widget estiver montado.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cada empresa é mostrada em uma coluna dentro de um `Row`, permitindo que ambas apareçam lado a lado na tela. Para cada item, é exibido o logotipo da empresa (usando uma imagem via `Image.network`) e uma descrição curta abaixo. Quando o usuário toca em uma empresa, a função `_launchURL()` é chamada e abre o link da empresa em um navegador externo.
+Esta pagina exibe diversas informações sobre diversas empresas que Bushnell já participou. A tela inclui uma AppBar customizada, que tem o título “Empresas” junto a um ícone de prédio, estilizando a interface de forma visualmente agradável. A AppBar também apresenta botões de navegação: um para voltar à tela anterior e outro para avançar à próxima página, que é a tela de prêmios (`PremiosScreen`).
+O conteúdo principal da tela é um `Container` com fundo marrom claro, onde os detalhes das empresas são exibidos no centro da tela. Cada empresa contém um nome, logotipo, link URL, e uma breve descrição. Estas informações estão armazenadas em uma lista de mapas (`List<Map<String, dynamic>>`).<br>
+Na tela, são mostradas duas empresas por vez, e um temporizador automático muda a exibição para as próximas duas empresas a cada 5 segundos, criando um efeito de rotação cíclica contínua. A função `_startAutoSwitch()` controla essa rotação, e o `setState()` é chamado para atualizar o índice de exibição (`currentIndex`), mantendo o ciclo ativo enquanto o widget estiver montado.
+Cada empresa é mostrada em uma coluna dentro de um `Row`, permitindo que ambas apareçam lado a lado na tela. Para cada item, é exibido o logotipo da empresa (usando uma imagem via `Image.network`) e uma descrição curta abaixo. Quando o usuário toca em uma empresa, a função `_launchURL()` é chamada e abre o link da empresa em um navegador externo.
 
 ***
 ## Prêmios
@@ -1020,7 +1029,7 @@ class _PremiosScreenState extends State<PremiosScreen> {
   }
 }
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Por ultimo, temos a pagina de prêmios e reconhecimentos que Nolan Bushnell teve na vida. Assim como em telas anteriores, esta página possui uma `AppBar` personalizada, com o título “Prêmios e Reconhecimentos” em destaque. A `AppBar` contém um botão de voltar para retornar à tela anterior e um botão de reinício que chama uma função para reiniciar a navegação do app, voltando à tela inicial.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O conteúdo principal da página é encapsulado em um `Container` com fundo marrom escuro. Centralizado no layout, o conteúdo é disposto em uma coluna, com uma lista de prêmios apresentados em pares, criando um ciclo de exibição rotativo. Cada prêmio é representado por um `Map` contendo o nome, uma imagem, e uma breve descrição.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; No corpo da página, os prêmios são exibidos lado a lado em pares (dois prêmios por vez) usando uma `Row`. Cada prêmio é mostrado com sua imagem e descrição em uma estrutura de `Column`, e o layout se adapta dinamicamente à lista de prêmios usando o índice `currentIndex`. Este índice é atualizado automaticamente a cada 5 segundos pela função `_startAutoSwitch()`, criando uma rotação contínua e automática que percorre todos os prêmios listados.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cada imagem é carregada de URLs externas (`Image.network`) e ajustada para se adequar ao layout sem distorção (`fit: BoxFit.contain`). A descrição de cada prêmio é apresentada abaixo da imagem em texto branco. A função `_restartApp()` permite voltar  à tela inicial.
+Por ultimo, temos a pagina de prêmios e reconhecimentos que Nolan Bushnell teve na vida. Assim como em telas anteriores, esta página possui uma `AppBar` personalizada, com o título “Prêmios e Reconhecimentos” em destaque. A `AppBar` contém um botão de voltar para retornar à tela anterior e um botão de reinício que chama uma função para reiniciar a navegação do app, voltando à tela inicial.
+O conteúdo principal da página é encapsulado em um `Container` com fundo marrom escuro. Centralizado no layout, o conteúdo é disposto em uma coluna, com uma lista de prêmios apresentados em pares, criando um ciclo de exibição rotativo. Cada prêmio é representado por um `Map` contendo o nome, uma imagem, e uma breve descrição.
+No corpo da página, os prêmios são exibidos lado a lado em pares (dois prêmios por vez) usando uma `Row`. Cada prêmio é mostrado com sua imagem e descrição em uma estrutura de `Column`, e o layout se adapta dinamicamente à lista de prêmios usando o índice `currentIndex`. Este índice é atualizado automaticamente a cada 5 segundos pela função `_startAutoSwitch()`, criando uma rotação contínua e automática que percorre todos os prêmios listados.
+Cada imagem é carregada de URLs externas (`Image.network`) e ajustada para se adequar ao layout sem distorção (`fit: BoxFit.contain`). A descrição de cada prêmio é apresentada abaixo da imagem em texto branco. A função `_restartApp()` permite voltar  à tela inicial.
