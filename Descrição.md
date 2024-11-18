@@ -4,39 +4,39 @@ Neste aplicativo, que funciona como praticamente como uma wiki bibliográfica de
 
 ## Main/Introdução
 ``` Dart
-import 'package:flutter/material.dart';
-import 'biography.dart';
+import 'package:flutter/material.dart'//Pega os materiais básicos do Flutter
+import 'biography.dart';// Acesso a pagina Biografia
 
 void main() => runApp(MyApp());
 
 class MyApp extends StatelessWidget {
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) {// Inicio da Construção da Pagina de Carregamento
     return MaterialApp(
-      home: LoadingScreen(),
+      home: LoadingScreen(),//Definição da Tela de  carregamento como a primeira pagina a aparecer
     );
   }
 }
 
 // Dados dinâmicos para a tela de carregamento
-class LoadingContent {
-  final String title;
+class LoadingContent {//Criação da Classe para a pagina de Carregamento
+  final String title;// Daqui pra baixo são todas declarações de Atributos da classe para a pagina de carregamento
   final String subtitle;
   final String imageUrl;
   final String atariLogoUrl;
-  final String chuckECheeseLogoUrl;
+  final String chuckECheeseLogoUrl;// Fim da declaração de atributos
 
-  LoadingContent({
+  LoadingContent({//Construção de todos atributos da classe para a pagina de carregamento
     required this.title,
     required this.subtitle,
     required this.imageUrl,
     required this.atariLogoUrl,
-    required this.chuckECheeseLogoUrl,
+    required this.chuckECheeseLogoUrl,// Fim da construção de todos os atributos
   });
 }
 
 // Conteúdo da tela de carregamento
-final loadingContent = LoadingContent(
+final loadingContent = LoadingContent(//Daqui pra baixo são a inserção de conteúdos nos respectivos atributos da classe para carregamento
   title: 'Nolan Bushnell',
   subtitle: 'Fundador da Atari\ne do Chuck E. Cheese\'s',
   imageUrl:
@@ -44,17 +44,18 @@ final loadingContent = LoadingContent(
 atariLogoUrl:
       'https://www.dropbox.com/scl/fi/oh8ishryv0686czpbysi1/Atari.png?rlkey=tv7s2ddl0tz9qi0sty8ga32zo&st=68oyuckt&raw=1',
   chuckECheeseLogoUrl:
-      'https://www.dropbox.com/scl/fi/k56hhojr3g1j6tk27838y/download-removebg-preview.png?rlkey=eatcge0le9ew5srntitnc2bac&st=ttblygc5&raw=1', // 
+      'https://www.dropbox.com/scl/fi/k56hhojr3g1j6tk27838y/download-removebg-preview.png?rlkey=eatcge0le9ew5srntitnc2bac&st=ttblygc5&raw=1', 
+// Fim da insercao de conteúdos
 );
 
 class LoadingScreen extends StatefulWidget {
   @override
-  _LoadingScreenState createState() => _LoadingScreenState();
+  _LoadingScreenState createState() => _LoadingScreenState();// Inicio da criação de transição de pagina de carregamento para a biografia
 }
 
 class _LoadingScreenState extends State<LoadingScreen>
     with TickerProviderStateMixin {
-  late AnimationController _controller;
+  late AnimationController _controller;// Controle da animação
   late Animation<double> _animation;
 
   @override
@@ -62,7 +63,7 @@ class _LoadingScreenState extends State<LoadingScreen>
     super.initState();
 
     _controller = AnimationController(
-      duration: const Duration(seconds: 2),
+      duration: const Duration(seconds: 2),// Duração da animação
       vsync: this,
     );
     _animation = CurvedAnimation(parent: _controller, curve: Curves.easeIn);
@@ -72,7 +73,7 @@ class _LoadingScreenState extends State<LoadingScreen>
     Future.delayed(Duration(seconds: 3), () {
       _controller.reverse().then((_) {
         Navigator.of(context).pushReplacement(
-          MaterialPageRoute(builder: (context) => BiographyScreen()),
+          MaterialPageRoute(builder: (context) => BiographyScreen()),// Navegação da pagina de carregamento para a biografia
         );
       });
     });
@@ -81,11 +82,11 @@ class _LoadingScreenState extends State<LoadingScreen>
   @override
   void dispose() {
     _controller.dispose();
-    super.dispose();
+    super.dispose();//Finalização da animação
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) {// Daqui pra baixo e a criação de conteúdos da própria pagina de Biografia
     return Scaffold(
       body: Container(
         decoration: BoxDecoration(
@@ -106,13 +107,13 @@ class _LoadingScreenState extends State<LoadingScreen>
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 Text(
-                  loadingContent.title,
-                  style: TextStyle(
+                  loadingContent.title,//Colocando o atributo da classe de titulo
+                  style: TextStyle(//Daqui pra baixo e as especificações da fonte
                     fontFamily: 'Roboto',
                     fontSize: 30,
                     fontWeight: FontWeight.bold,
                     letterSpacing: 1.2,
-                    color: Colors.black87,
+                    color: Colors.black87,// Fim das especificações
                   ),
                 ),
                 SizedBox(height: 10),
@@ -120,13 +121,13 @@ class _LoadingScreenState extends State<LoadingScreen>
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Image.network(
-                      loadingContent.atariLogoUrl,
-                      width: 70,
-                      height: 70,
+                      loadingContent.atariLogoUrl,//Colocando o atributo da logo do Atari
+                      width: 70,//Tamanho
+                      height: 70,//Tamanho
                     ),
                     SizedBox(width: 30),
                     Image.network(
-                      loadingContent.chuckECheeseLogoUrl,
+                      loadingContent.chuckECheeseLogoUrl,//Colocando o atributo da logo da ChuckEChesse
                       width: 70,
                       height: 70,
                     ),
@@ -134,22 +135,22 @@ class _LoadingScreenState extends State<LoadingScreen>
                 ),
                 SizedBox(height: 20),
                 Text(
-                  loadingContent.subtitle,
+                  loadingContent.subtitle,//Colocando o atributo de subtítulo
                   style: TextStyle(
                     fontFamily: 'Roboto',
                     fontSize: 18,
                     fontWeight: FontWeight.normal,
                     color: Colors.black54,
                     letterSpacing: 1.0,
-                    height: 1.5,
+                    height: 1.5,//Tamanho
                   ),
                   textAlign: TextAlign.center,
                 ),
                 SizedBox(height: 20),
                 Image.network(
-                  loadingContent.imageUrl,
-                  width: 220,
-                  height: 220,
+                  loadingContent.imageUrl,// Colocando o atributo de imagem 
+                  width: 220,//Tamanho
+                  height: 220,//Tamanho
                 ),
               ],
             ),
@@ -166,43 +167,43 @@ Com o início da navegação, uma animação começa, trocando para a primeira t
 
 ## Biografia ou Biography(Porque somos chiques)
 ``` Dart
-import 'package:flutter/material.dart';
-import 'Atari.dart';
+import 'package:flutter/material.dart';//Pegando os materiais básico do Flutter
+import 'Atari.dart';// Acesso a pagina da Atari
 
 class BiographyScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: Colors.grey[300],
+      appBar: AppBar(//Criação de um Cabeçalho para a pagina de Biografia
+        backgroundColor: Colors.grey[300],//Fundo
         elevation: 0,
-        title: Text(
+        title: Text(//Titulo
           'Biografia',
           style: TextStyle(
-            color: Colors.black,
-            fontSize: 24,
+            color: Colors.black,//Cor
+            fontSize: 24,//Tamanho
             fontWeight: FontWeight.bold,
           ),
         ),
-        centerTitle: true,
+        centerTitle: true,//Colocando o titulo no centro
         actions: [
           Padding(
             padding:
                 const EdgeInsets.only(right: 8.0), // Aproxima a seta da borda
             child: IconButton(
               icon: Icon(Icons.arrow_forward_ios, color: Colors.black),
-              onPressed: () {
+              onPressed: () {//Método para a navegação
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => AtariScreen()),
+                  MaterialPageRoute(builder: (context) => AtariScreen()),// Para qual pagina Navegar
                 );
               },
             ),
           ),
         ],
       ),
-      body: Container(
-        color: Colors.grey[300],
+      body: Container(//Caixa
+        color: Colors.grey[300],//Cor
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10),
         child: SingleChildScrollView(
           child: Column(
@@ -210,18 +211,18 @@ class BiographyScreen extends StatelessWidget {
             children: [
               _buildBiographySection(
                 context,
-                imageUrl:
-                    'https://www.dropbox.com/scl/fi/q4n238b5iqrd2qfltdw8h/download.jpg?rlkey=zf4fasbven2ouyb6d73wu93r9&st=e7f8qu2b&raw=1',
-                text:
+                imageUrl://Imagem
+                    'https://www.dropbox.com/scl/fi/q4n238b5iqrd2qfltdw8h/download.jpg?rlkey=zf4fasbven2ouyb6d73wu93r9&st=e7f8qu2b&raw=1',// Imagem
+                text://Texto da Biografia
                     'Nolan Kay Bushnell nasceu em Clearfield, Utah, Estados Unidos em 1943. Ele sempre teve um fascínio por tecnologia e eletrônica, o que o levou a estudar engenharia elétrica na Universidade de Utah. Durante seu tempo como estudante universitário, Bushnell começou a desenvolver um interesse por jogos de arcade e computadores, tendo sido exposto aos primeiros conceitos de computação gráfica e jogos eletrônicos em um ambiente acadêmico.',
               ),
-              SizedBox(height: 20),
+              SizedBox(height: 20),//Tamanho
               _buildBiographySection(
                 context,
                 imageUrl:
-                    'https://www.dropbox.com/scl/fi/8p0wtdp161gdufmyd7xh5/nolan2.webp?rlkey=orw7yrdo77v1xcduuxmd84fku&st=kowluezb&raw=1',
+                    'https://www.dropbox.com/scl/fi/8p0wtdp161gdufmyd7xh5/nolan2.webp?rlkey=orw7yrdo77v1xcduuxmd84fku&st=kowluezb&raw=1',//Imagem
                 text:
-                    'Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de ser contratado pela Disney, mas a empresa não tinha o hábito de contratar recém-formados. Em vez disso, Bushnell trabalhou como engenheiro elétrico na Ampex. Na Ampex, ele conheceu o colega Ted Dabney e descobriu que eles tinham um interesse comum. Bushnell compartilhou sua ideia de uma pizzaria com videogames com Dabney, e levou Dabney ao laboratório de informática do Laboratório de Inteligência Artificial de Stanford para mostrar-lhe o Spacewar.',
+                    'Após a formatura, Bushnell mudou-se de Utah para a Califórnia na esperança de ser contratado pela Disney, mas a empresa não tinha o hábito de contratar recém-formados. Em vez disso, Bushnell trabalhou como engenheiro elétrico na Ampex. Na Ampex, ele conheceu o colega Ted Dabney e descobriu que eles tinham um interesse comum. Bushnell compartilhou sua ideia de uma pizzaria com videogames com Dabney, e levou Dabney ao laboratório de informática do Laboratório de Inteligência Artificial de Stanford para mostrar-lhe o Spacewar.',//Texto Biografia
               ),
             ],
           ),
@@ -231,9 +232,9 @@ class BiographyScreen extends StatelessWidget {
   }
 
   Widget _buildBiographySection(BuildContext context,
-      {required String imageUrl, required String text}) {
-    return Container(
-      decoration: BoxDecoration(
+      {required String imageUrl, required String text}) {//Chamando os atributos "Imagem", "Texto".
+    return Container(//Caixa
+      decoration: BoxDecoration(//Inicio de definições da caixa.
         color: Colors.white,
         borderRadius: BorderRadius.circular(15),
         boxShadow: [
@@ -249,18 +250,18 @@ class BiographyScreen extends StatelessWidget {
           ClipRRect(
             borderRadius: BorderRadius.vertical(top: Radius.circular(15)),
             child: Image.network(
-              imageUrl,
-              width: double.infinity,
-              height: 200,
-              fit: BoxFit.cover,
+              imageUrl,//Chamando o atributo imagem.
+              width: double.infinity,//Tamanho
+              height: 200,//Tamanho
+              fit: BoxFit.cover,//Tamanho
             ),
           ),
           Padding(
             padding: EdgeInsets.all(16),
             child: Text(
-              text,
+              text,//Chamando o atributo texto
               style: TextStyle(fontSize: 16, color: Colors.black87),
-              textAlign: TextAlign.justify,
+              textAlign: TextAlign.justify,//Alinhamento do Texto
             ),
           ),
         ],
@@ -275,9 +276,9 @@ Uma das primeiras páginas, aqui se começa a ver também sendo utilizado elemen
 ***
 ## Atari
 ``` Dart
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';//Pegando os materiais básico do Flutter
 import 'package:url_launcher/url_launcher.dart';
-import 'Pizza.dart';
+import 'Pizza.dart';//Acesso a pagina "Pizza"
 
 class AtariScreen extends StatelessWidget {
   // Função para abrir um link externo
@@ -293,7 +294,7 @@ class AtariScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
+      appBar: AppBar(//Criação de um Cabeçalho
         backgroundColor: Colors.grey[300],
         elevation: 0,
         automaticallyImplyLeading: false,
@@ -309,8 +310,8 @@ class AtariScreen extends StatelessWidget {
             Row(
               children: [
                 Text(
-                  '1972',
-                  style: TextStyle(
+                  '1972',//Texto
+                  style: TextStyle(//Definições do Texto
                     color: Colors.black,
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
@@ -318,17 +319,17 @@ class AtariScreen extends StatelessWidget {
                 ),
                 SizedBox(width: 10),
                 GestureDetector(
-                  onTap: _launchURL,
-                  child: Image.network(
+                  onTap: _launchURL,//Função para quando a imagem for apertada
+                  child: Image.network(//Site
                     'https://www.dropbox.com/scl/fi/oh8ishryv0686czpbysi1/Atari.png?rlkey=tv7s2ddl0tz9qi0sty8ga32zo&st=68oyuckt&raw=1',
-                    width: 40,
-                    height: 40,
+                    width: 40,//Tamanho
+                    height: 40,//Tamanho
                   ),
                 ),
-                SizedBox(width: 10),
+                SizedBox(width: 10),//Tamanho
                 Text(
-                  '1978',
-                  style: TextStyle(
+                  '1978'//Texto
+                  style: TextStyle(//Definições do Texto
                     color: Colors.black,
                     fontSize: 20,
                     fontWeight: FontWeight.bold,
@@ -350,77 +351,77 @@ class AtariScreen extends StatelessWidget {
         ),
       ),
       body: SingleChildScrollView(
-        child: Container(
+        child: Container(//Caixa
           color: Colors.redAccent,
           padding: EdgeInsets.all(16),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
+              Text(//Texto
                 'Co-fundador e CEO',
-                style: TextStyle(
+                style: TextStyle//Definições do Texto
                   color: Colors.black,
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
                 ),
-                textAlign: TextAlign.left,
+                textAlign: TextAlign.left,//Alinhamento
               ),
-              Text(
+              Text(//Texto
                 'Fundada em: 1972',
-                style: TextStyle(
+                style: TextStyle(//Definições do Texto
                   color: Colors.black,
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
                 ),
-                textAlign: TextAlign.left,
+                textAlign: TextAlign.left,//Alinhamento
               ),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
-                  Image.network(
+                  Image.network(//Link de imagem
                     'https://www.dropbox.com/scl/fi/w6sx2i4vbcjyhrhs7mpkm/Corbis-RR018990.jpg?rlkey=bvqh9gg2ktfjyi99lbhpfshk8&st=yqrtlui5&raw=1',
-                    width: 100,
-                    height: 100,
+                    width: 100,//Tamanho
+                    height: 100,//Tamanho
                     fit: BoxFit.cover,
                   ),
-                  Image.network(
+                  Image.network(//Link de imagem
                     'https://www.dropbox.com/scl/fi/4942l2l32ror9ylk5re3d/ted_dabney.jpg?rlkey=38divcg21ubb18zp2kyvsp4le&st=w3wbnwss&raw=1',
-                    width: 100,
-                    height: 100,
+                    width: 100,//Tamanho
+                    height: 100,//Tamanho
                     fit: BoxFit.cover,
                   ),
                 ],
               ),
-              SizedBox(height: 10),
-              Text(
+              SizedBox(height: 10),//Tamanho
+              Text(//Texto
                 'Bushnell, junto com Ted Dabney, foi cofundador da Atari, pioneira na indústria de videogames, que lançou Pong e se tornou uma das maiores empresas de tecnologia e entretenimento da época.',
-                style: TextStyle(
+                style: TextStyle(//Definição do Texto
                   color: Colors.black,
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
                 ),
-                textAlign: TextAlign.left,
+                textAlign: TextAlign.left,//Alinhamento
               ),
-              SizedBox(height: 20),
+              SizedBox(height: 20),//Tamanho
               Column(
                 children: [
-                  Text(
+                  Text(//Texto
                     '1° Processo de games da história',
-                    style: TextStyle(
+                    style: TextStyle(//Definição Texto
                       color: Colors.black,
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
-                  SizedBox(height: 10),
+                  SizedBox(height: 10),//Tamanho
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
-                      Image.network(
+                      Image.network(//Link imagem
                         'https://www.dropbox.com/scl/fi/btej75jyjt7anld3gnk9t/378001571-42caa4b7-c8f1-4951-8cdc-1618b6e236d8.jpg?rlkey=wrxr9n6wqkphcrubyzacnmbya&st=pz36digj&raw=1',
-                        width: 150,
-                        height: 150,
-                        fit: BoxFit.cover,
+                        width: 150,//Tamanho
+                        height: 150,//Tamanho
+                        fit: BoxFit.cover,//Tamanho
                       ),
                       Text(
                         'vs',
